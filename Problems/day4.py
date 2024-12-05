@@ -147,12 +147,6 @@ class Solution():
             return 0
 
 
-    
-
-
-        
-
-
 sol = Solution()
 sol.readInput()
 print(sol.countString2())
