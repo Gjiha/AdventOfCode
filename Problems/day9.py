@@ -100,18 +100,7 @@ class Solution():
         
         return checkSumTot
 
-        
-
 
 sol = Solution()
 print(sol.countChecksum2())
 
-
-# l = [0,0,9,9,2,1,1,1,7,7,7,0,4,4,0,3,3,3,0,0,0,0,5,5,5,5,0,6,6,6,6,0,0,0,0,0,8,8,8,8]
-# t = []
-# for i, num in enumerate(l):
-#    if i == 0:
-#        t.append(0)
-#    else:
-#        t.append((i*num))
-# print(t)
